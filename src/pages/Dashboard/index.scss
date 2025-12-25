@@ -1,0 +1,130 @@
+.dashboard {
+  .card-icon {
+    color: #1890ff;
+    margin-right: 4px;
+  }
+
+  .card-extra-icon {
+    font-size: 14px;
+  }
+
+  .stat-label {
+    font-size: 12px;
+    color: #999;
+    margin-bottom: 4px;
+  }
+
+  .energy-category {
+    .energy-item {
+      margin-bottom: 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid #f0f0f0;
+
+      &:last-child {
+        border-bottom: none;
+      }
+
+      .energy-title {
+        font-size: 14px;
+        font-weight: 500;
+        color: #333;
+        margin-bottom: 8px;
+      }
+
+      .energy-data {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 4px;
+
+        .energy-label {
+          font-size: 12px;
+          color: #999;
+        }
+      }
+    }
+  }
+
+  .trend-down {
+    color: #3f8600;
+    font-size: 12px;
+    margin-left: 4px;
+  }
+
+  .equipment-table {
+    margin-bottom: 16px;
+
+    :global(.ant-table-thead > tr > th) {
+      background: #fafafa;
+      font-weight: 500;
+    }
+  }
+
+  .equipment-metrics {
+    display: flex;
+    justify-content: space-around;
+    padding-top: 12px;
+    border-top: 1px solid #f0f0f0;
+
+    .metric-item {
+      text-align: center;
+
+      .metric-value {
+        display: block;
+        font-size: 18px;
+        font-weight: 600;
+        color: #333;
+        margin-bottom: 4px;
+      }
+    }
+  }
+
+  .project-info-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 8px;
+    font-size: 14px;
+  }
+
+  .event-status {
+    text-align: center;
+    padding: 20px 0;
+
+    p {
+      margin-top: 16px;
+      color: #666;
+      font-size: 14px;
+    }
+  }
+
+  .event-stat-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px solid #f0f0f0;
+
+    &:last-child {
+      border-bottom: none;
+    }
+
+    .event-count {
+      font-weight: 600;
+      color: #333;
+    }
+  }
+
+  .dashboard-card {
+    height: 100%;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+
+    :global(.ant-card-head) {
+      border-bottom: 1px solid #f0f0f0;
+    }
+
+    :global(.ant-card-body) {
+      padding: 16px;
+    }
+  }
+}
